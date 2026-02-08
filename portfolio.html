@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vasudeva Reddy | Portfolio</title>
+    <meta name="description" content="Portfolio of Vasudeva Reddy - Aspiring Software Developer skilled in Python, Java, HTML, CSS, SQL and AI.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+         :root {
+            --primary: #813a86;
+            --secondary: #0063d4;
+            --bg: #f9fafb;
+            --text: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        header {
+            background: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            color: var(--primary);
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 600;
+            margin-left: 20px;
+            transition: .3s;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #fff;
+        }
+        
+        .hero h1 {
+            font-size: 2.4rem;
+        }
+        
+        section {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all .7s ease;
+        }
+        
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        h2 {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .skills-grid,
+        .projects-grid {
+            display: grid;
+            gap: 20px;
+        }
+        
+        .skills-grid {
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        }
+        
+        .skill {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+        }
+        
+        .projects-grid {
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        
+        .project-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+        }
+        
+        .project-card h3 {
+            color: var(--primary);
+        }
+        
+        .project-links a {
+            display: inline-block;
+            padding: 8px 16px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+        
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 16px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #eee;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Vasudeva Reddy</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero visible">
+        <h1>Hi, I'm Vasudeva Reddy</h1>
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/vasudeva-reddy-874412399/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>A Computer Science student passionate about solving real-world problems with AI, Data Science & efficient coding practices.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill"><b>Programming:</b> C, Java, Python</div>
+            <div class="skill"><b>Web:</b> HTML, CSS</div>
+            <div class="skill"><b>Databases:</b> SQL (Oracle)</div>
+            <div class="skill"><b>Tools:</b> Tableau, Weka, Figma</div>
+            <div class="skill"><b>Core:</b> DSA, DBMS, OS, AI, ML</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Smart Research Chatbot</h3>
+                <p>Research paper querying & summarization using NLP & APIs.</p>
+            </div>
+            <div class="project-card">
+                <h3>Hyderabad Sound Analysis</h3>
+                <p>Geospatial analysis using Python, GeoPandas, Streamlit & Folium.</p>
+            </div>
+            <div class="project-card">
+                <h3>Sorting Visualizer</h3>
+                <p>Interactive visualizer using HTML, CSS & JavaScript.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <ul>
+            <li><b>B.Tech CSE</b> – GRIET | CGPA: 6.42</li>
+            <li><b>Intermediate</b> – Narayana Junior College | 84.5%</li>
+            <li><b>SSC</b> – Paramita High School | GPA: 10.0</li>
+        </ul>
+    </section>
+
+    <section id="achievements">
+        <h2>Achievements</h2>
+        <div class="card-grid">
+            <div class="card"><b>10k Marathon Winner</b></div>
+            <div class="card"><b>FIDE Rating: 1250 – Chess Player</b></div>
+            <div class="card"><b>Smart-Coder Award – Smart Interviews</b></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:Vasureddy8629@gmail.com">Vasureddy8629@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919392845153">+91 9392845153</a></p>
+    </section>
+
+    <footer>© 2025 Vasudeva Reddy | Portfolio</footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section:not(.hero)');
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.2
+            });
+            sections.forEach(sec => observer.observe(sec));
+        });
+    </script>
+</body>
+
+</html>
